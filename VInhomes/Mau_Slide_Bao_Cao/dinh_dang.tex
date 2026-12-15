@@ -1,0 +1,284 @@
+\usepackage[utf8]{vietnam}
+%\usepackage{fontspec}
+%\usefonttheme[stillsansseriftext]{serif}
+%\usepackage[lite]{mtpro2}
+%\usepackage[noTS1]{mathtime}
+\setbeamerfont{frametitle}{series=\bfseries,family=\sffamily}  % đậm tiêu đề frame
+% Font cho tiêu đề Mục lục (frametitle)
+\setbeamerfont{frametitle}{family=\sffamily,series=\bfseries}
+
+% Font cho các mục trong Mục lục
+\setbeamerfont{section in toc}{family=\sffamily}
+\setbeamerfont{subsection in toc}{family=\sffamily}
+\setbeamerfont{subsubsection in toc}{family=\sffamily}
+%\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{multicol}
+\usepackage{subcaption}
+%in đậm greek
+\usepackage{bm}
+%Viết tắt ma trận vector
+\newcommand{\A}{\mathcal A}
+\renewcommand{\AA}{\mathbb A}
+\newcommand{\B}{\mathcal B}
+\newcommand{\BB}{\mathbb B}
+\newcommand{\C}{\mathcal C}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\D}{\mathcal D}
+\newcommand{\DD}{\mathbb D}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\G}{\mathcal G}
+\newcommand{\GG}{\mathbb G}
+\renewcommand{\H}{\mathcal H}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\I}{\mathcal I}
+\newcommand{\II}{\mathbb I}
+\newcommand{\J}{\mathcal J}
+\newcommand{\JJ}{\mathbb J}
+\newcommand{\K}{\mathcal K}
+\newcommand{\KK}{\mathbb K}
+\renewcommand{\L}{\mathcal L}
+\newcommand{\LL}{\mathbb L}
+\newcommand{\M}{\mathcal M}
+\newcommand{\MM}{\mathbb M}
+\newcommand{\N}{\mathcal N}
+\newcommand{\NN}{\mathbb N}
+\renewcommand{\O}{\mathcal O}
+\newcommand{\OO}{\mathbb O}
+\renewcommand{\P}{\mathcal P}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\R}{\mathcal R}
+\newcommand{\RR}{\mathbb R}
+\renewcommand{\S}{\mathcal S}
+\renewcommand{\SS}{\mathbb S}
+\newcommand{\T}{\mathcal T}
+\newcommand{\TT}{\mathbb T}
+\newcommand{\U}{\mathcal U}
+\newcommand{\UU}{\mathbb U}
+\newcommand{\VV}{\mathbb V}
+\newcommand{\W}{\mathcal W}
+\newcommand{\WW}{\mathbb W}
+\newcommand{\X}{\mathcal X}
+\newcommand{\XX}{\mathbb X}
+\newcommand{\Y}{\mathcal Y}
+\newcommand{\YY}{\mathbb Y}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\hoac}{\vee}
+\newcommand{\va}{\wedge}
+% ----- Latin thường -----
+\newcommand{\ma}{\bm{a}}
+\newcommand{\vzo}{\bm{0}}
+\newcommand{\mb}{\bm{b}}
+\newcommand{\mc}{\bm{c}}
+%\newcommand{\md}{\bm{d}}
+\newcommand{\me}{\bm{e}}
+\newcommand{\mf}{\bm{f}}
+\newcommand{\mg}{\bm{g}}
+\newcommand{\mh}{\bm{h}}
+\newcommand{\mi}{\bm{i}}
+\newcommand{\mj}{\bm{j}}
+\newcommand{\mk}{\bm{k}}
+\newcommand{\ml}{\bm{l}}
+\newcommand{\mm}{\bm{m}}
+\newcommand{\mn}{\bm{n}}
+\newcommand{\mo}{\bm{o}}
+\newcommand{\mpvec}{\bm{p}}
+\newcommand{\mq}{\bm{q}}
+\newcommand{\mr}{\bm{r}}
+\newcommand{\ms}{\bm{s}}
+\newcommand{\mt}{\bm{t}}
+\newcommand{\muvec}{\bm{u}} % tránh đụng \mu
+\newcommand{\mv}{\bm{v}}
+\newcommand{\mw}{\bm{w}}
+\newcommand{\mx}{\bm{x}}
+\newcommand{\my}{\bm{y}}
+\newcommand{\mz}{\bm{z}}
+
+%\usepackage{bm}
+% ----- Greek thường -----
+\newcommand{\malpha}{\bm{\alpha}}
+\newcommand{\mbeta}{\bm{\beta}}
+\newcommand{\mgamma}{\bm{\gamma}}
+\newcommand{\mdelta}{\bm{\delta}}
+\newcommand{\mepsilon}{\bm{\epsilon}}
+\newcommand{\mvarepsilon}{\bm{\varepsilon}}
+\newcommand{\mtheta}{\bm{\theta}}
+\newcommand{\mlambda}{\bm{\lambda}}
+\newcommand{\mmu}{\bm{\mu}}
+\newcommand{\mpi}{\bm{\pi}}
+\newcommand{\msigma}{\bm{\sigma}}
+\newcommand{\mphi}{\bm{\phi}}
+\newcommand{\mpsi}{\bm{\psi}}
+\newcommand{\momega}{\bm{\omega}}
+\newcommand{\mrho}{\bm{\rho}}
+% ==================================================
+% II. MA TRẬN (đậm, đứng thẳng)
+%     Quy ước: chữ hoa + greek hoa
+% ==================================================
+
+% ----- Latin hoa -----
+\newcommand{\mA}{\bm{A}}
+\newcommand{\mB}{\bm{B}}
+\newcommand{\mC}{\bm{C}}
+\newcommand{\mD}{\bm{D}}
+\newcommand{\mE}{\bm{E}}
+\newcommand{\mF}{\bm{F}}
+\newcommand{\mG}{\bm{G}}
+\newcommand{\mH}{\bm{H}}
+\newcommand{\mI}{\bm{I}}
+\newcommand{\mJ}{\bm{J}}
+\newcommand{\mK}{\bm{K}}
+\newcommand{\mL}{\bm{L}}
+\newcommand{\mM}{\bm{M}}
+\newcommand{\mN}{\bm{N}}
+\newcommand{\mP}{\bm{P}}
+\newcommand{\mQ}{\bm{Q}}
+\newcommand{\mR}{\bm{R}}
+\newcommand{\mS}{\bm{S}}
+\newcommand{\mT}{\bm{T}}
+\newcommand{\mU}{\bm{U}}
+\newcommand{\mV}{\bm{V}}
+\newcommand{\mW}{\bm{W}}
+\newcommand{\mX}{\bm{X}}
+\newcommand{\mY}{\bm{Y}}
+\newcommand{\mZ}{\bm{Z}}
+
+% ----- Greek hoa -----
+\newcommand{\mGamma}{\bm{\Gamma}}
+\newcommand{\mDelta}{\bm{\Delta}}
+\newcommand{\mTheta}{\bm{\Theta}}
+\newcommand{\mLambda}{\bm{\Lambda}}
+\newcommand{\mXi}{\bm{\Xi}}
+\newcommand{\mPi}{\bm{\Pi}}
+\newcommand{\mSigma}{\bm{\Sigma}}
+\newcommand{\mPhi}{\bm{\Phi}}
+\newcommand{\mPsi}{\bm{\Psi}}
+\newcommand{\mOmega}{\bm{\Omega}}
+
+% ==================================================
+% III. TOÁN THỐNG KÊ
+% ==================================================
+
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\V}{\operatorname{Var}}
+\newcommand{\VaR}{\operatorname{VaR}}
+\newcommand{\CoVaR}{\operatorname{CoVaR}}
+\newcommand{\MES}{\operatorname{MES}}
+\newcommand{\ES}{\operatorname{ES}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\Corr}{\operatorname{Corr}}
+\newcommand{\Dom}{\operatorname{Dom}}
+\newcommand{\Ran}{\operatorname{Ran}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Nn}{\mathcal{N}}
+\newcommand{\Ll}{\mathcal{L}}
+\newcommand{\trace}{\operatorname{tr}}
+\newcommand{\Skew}{\operatorname{Skew}}
+\newcommand{\Skewt}{\text{Skew-t}}
+\newcommand{\Kurt}{\operatorname{Kurt}}
+\newcommand{\dx}{\operatorname{d}\!x}
+\newcommand{\dy}{\operatorname{d}\!y}
+\newcommand{\dz}{\operatorname{d}\!z}
+\newcommand{\dt}{\operatorname{d}\!t}
+\newcommand{\du}{\operatorname{d}\!u}
+\newcommand{\dv}{\operatorname{d}\!v}
+\newcommand{\dell}{\operatorname{d}\!\ell}
+\newcommand{\dtau}{\operatorname{d}\!\tau}
+%In đậm tiêu đề
+\setbeamerfont{frametitle}{series=\bfseries}
+
+%Các block
+\usepackage{amsthm}
+% Màu nền chung cho các block
+\setbeamercolor{block body}{bg=pinklotus!10}
+\setbeamercolor{block title}{bg=pinklotus!20, fg=pinklotus}
+
+\setbeamercolor{block body example}{bg=pinklotus!10}
+\setbeamercolor{block title example}{bg=pinklotus!20, fg=pinklotus}
+
+\setbeamercolor{block body alerted}{bg=pinklotus!10}
+\setbeamercolor{block title alerted}{bg=pinklotus!20, fg=pinklotus}
+%================= THEOREM =================
+\theoremstyle{definition}
+\setbeamertemplate{theorems}[numbered]
+\newtheorem{dl}{\sffamily\bfseries Định lý}[section]
+\newtheorem{dn}{\sffamily\bfseries Định nghĩa}[section]
+\newtheorem{tc}{\sffamily\bfseries Tính chất}[section]
+\newtheorem{kn}{\sffamily\bfseries Khái niệm}[section]
+\newtheorem{ghichu}{\sffamily\bfseries Ghi chú}[section]
+\newtheorem{qt}{\sffamily\bfseries Quy tắc}[section]
+\newtheorem{hq}{\sffamily\bfseries Hệ quả}[section]
+\newtheorem{qu}{\sffamily\bfseries Bài tập 1}[section]
+% Trong preamble
+\newcounter{vidu}[section]
+\renewcommand{\thevidu}{\thesection.\arabic{vidu}}
+
+\makeatletter
+\newenvironment{vidu}[1][Ví dụ]{%
+	\ifnum\beamer@slideinframe=1
+	\refstepcounter{vidu}%
+	\fi
+	\begin{exampleblock}{\sffamily\textbf{#1~\thevidu}}%
+	}{%
+	\end{exampleblock}%
+}
+\makeatother
+
+%Môi trường đặt code
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{wrapfig}
+\lstset{
+	basicstyle=\ttfamily\small,     % font mono, nhỏ gọn
+	keywordstyle=\color{blue},      % màu từ khóa
+	stringstyle=\color{teal},       % màu chuỗi
+	commentstyle=\color{gray},      % màu chú thích
+	backgroundcolor=\color{gray!10},% nền xám nhẹ
+	frame=single,                   % khung bao quanh
+	breaklines=true,                % tự ngắt dòng
+	showstringspaces=false,
+}
+
+%Theme
+\usetheme{CambridgeUS}
+\usecolortheme{dolphin} % hoặc dolphin, beaver, crane, etc.
+\usepackage[table]{xcolor}
+%\definecolor{pinklotus}{RGB}{210,50,130}
+\definecolor{pinklotus}{RGB}{60,80,198}
+%\definecolor{pinklotus}{RGB}{65,0,147}
+%\definecolor{pinklotus}{RGB}{95,168,160}
+\setbeamercolor{structure}{fg=pinklotus} %Liên bảo đẹp
+\usepackage{mathtools}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\setbeamertemplate{caption}[numbered]
+\usepackage[absolute,overlay]{textpos}
+\setbeamertemplate{items}[square]
+\setbeamercolor{itemize item}{fg=blue!70!black}
+\setbeamercolor{itemize subitem}{fg=blue!70!black}
+\setbeamercolor{itemize subsubitem}{fg=blue!70!black}
+\usetikzlibrary{arrows.meta, positioning, fit, calc}
+\usepackage{circuitikz}
+\usetikzlibrary{intersections}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\setbeamertemplate{section in toc}{
+	\leavevmode
+	\leftskip=0em
+	{\bfseries\color{pinklotus}
+		\inserttocsectionnumber.\ \inserttocsection\par}
+}
+\setbeamertemplate{subsection in toc}[subsections numbered]
+\setbeamercolor{section title box}{
+	bg=pinklotus!15,   % nền nhạt
+	fg=pinklotus       % chữ
+}
+%\usepgfplotslibrary{groupplots} 
+%\usepackage{algorithm}
+%\usepackage{algorithmic}
+\usetikzlibrary{arrows.meta, positioning, shapes.geometric}
+\usepackage{xcolor}

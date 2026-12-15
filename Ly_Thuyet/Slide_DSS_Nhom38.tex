@@ -1,0 +1,84 @@
+\documentclass[10pt]{beamer}
+\input{st}
+
+\newcommand{\chapterURL}{https://drive.google.com/file/d/1lXMjL2IRj4pTdrywCrHB0aVi9ePHUn-b/view}
+\newcommand{\nguon}[2]{%
+  \par\medskip{\scriptsize\color{pinklotus}%
+  \href{\chapterURL}{Nguồn: EM4212, Chương 5, mục #1, slide #2.}\par}}
+\newcommand{\hopmuc}[1]{%
+  \begin{beamercolorbox}[wd=\textwidth,sep=1em,center,rounded=true,shadow=true]{section title box}
+    {\LARGE\bfseries #1}
+  \end{beamercolorbox}}
+\newcommand{\nhom}[3]{%
+  \begin{frame}{Nội dung mục này}
+    \hopmuc{#1}
+    \begin{block}{Mục đích đánh giá}#2\end{block}
+    \begin{block}{Chỉ tiêu trong nhóm}#3\end{block}
+    \nguon{5.4}{57--67}
+  \end{frame}}
+\newcommand{\chitieu}[8]{%
+  \begin{frame}{#1}
+    \framesubtitle{#2 \hfill Đơn vị: #3}
+    \begin{block}{Công thức}
+      {\large\[#4\]}
+      #5
+    \end{block}
+    \textbf{Ý nghĩa.} #6\par\medskip
+    \textbf{Cách đánh giá.} #7\par
+    \nguon{5.4}{#8}
+  \end{frame}}
+
+\title[Thẻ điểm tài chính]{\sffamily\textbf{Thẻ điểm tài chính}}
+\subtitle{\sffamily\textbf{Financial Scorecard}}
+\author[EM4212]{}
+\institute{\sffamily FaMI-HUST}
+\date{HÀ NỘI 2026}
+\subject{Phân tích kinh doanh}
+
+\begin{document}
+
+\begin{frame}{\centering Khoa Toán - Tin}
+  \begin{beamercolorbox}[wd=\textwidth,sep=1em,center,rounded=true,shadow=true]{section title box}
+    {\Large\bfseries THẺ ĐIỂM TÀI CHÍNH}\\[0.3em]
+    {\large Financial Scorecard}
+  \end{beamercolorbox}
+  \begin{center}
+    \vspace{0.8em}
+    \textbf{Báo cáo học phần Phân tích kinh doanh}\\[0.3em]
+    EM4212\\[0.3em]
+    \textbf{Nhóm 5}
+  \end{center}
+  \begin{center}
+    Hà Nội, 2026
+  \end{center}
+\end{frame}
+
+\begin{frame}{Mục lục}
+  \small
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.48\textwidth}
+      \tableofcontents[sections={1}]
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \tableofcontents[sections={2}]
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\AtBeginSection[]{
+  \begin{frame}{Nội dung mục này}
+    \hopmuc{\insertsectionnumber.\ \insertsection}
+    \vspace{1em}
+    {\small
+      \begin{multicols}{2}
+        \tableofcontents[currentsection,sectionstyle=hide,hideothersubsections]
+      \end{multicols}
+    }
+  \end{frame}
+}
+
+\input{sec1}
+\input{sec2}
+\input{sec3}
+\input{sec4}
+\end{document}

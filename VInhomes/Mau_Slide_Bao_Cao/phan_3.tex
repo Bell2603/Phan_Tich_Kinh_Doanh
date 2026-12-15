@@ -1,0 +1,66 @@
+\section{03 \quad TC2 \quad Khả năng sinh lời}
+\begin{frame}{Lợi nhuận tăng nhưng tài sản bình quân tăng nhanh hơn}
+\pairVH{Lợi nhuận sau thuế \enspace (tỷ đồng)}
+{\barsVH{43.335}{33.533}{33.533}{35.073}{35.073}{43.335}{43.335}{sea}}
+{ROA \enspace (\%)}
+{\barsVH{8.316}{8.316}{8\dc32}{6.953}{6\dc95}{6.410}{6\dc41}{rust}}
+\keyVH{Năm 2025, lợi nhuận sau thuế tăng \greenVH{23,56\%}. Tổng tài sản bình quân tăng khoảng \textbf{34,02\%}, khiến ROA giảm từ 6,95\% xuống 6,41\%.}
+\noteVH{Nguồn \cite{csv}. Tài sản bình quân bằng lợi nhuận sau thuế chia cho ROA dạng thập phân.}
+\end{frame}
+
+\begin{frame}{Giá vốn chiếm gần 70 đồng trên 100 đồng doanh thu thuần}
+\tagline{TC2-KPI02 \quad Tỷ lệ giá vốn trên doanh thu thuần}
+\vspace{-.45em}\[
+ \frac{\text{Giá vốn hàng bán}}{\text{Doanh thu thuần hợp nhất}}\times 100\%
+\]
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\textbf{Trên 100 đồng doanh thu thuần} & \textbf{2023} & \textbf{2024} & \textbf{2025}\\
+\midrule
+Giá vốn (đồng) & 65,52 & 67,78 & \redVH{69,76}\\
+Lợi nhuận gộp còn lại (đồng) & 34,48 & 32,22 & \redVH{30,24}\\
+\bottomrule
+\end{tabular*}
+\keyVH{Tỷ lệ giá vốn tăng 1,98 điểm phần trăm năm 2025. Ban quản lý dự án và kế toán quản trị cần tách ảnh hưởng của cơ cấu căn bàn giao trước khi điều chỉnh dự toán.}
+\noteVH{Suy ra từ quan hệ giữa doanh thu thuần, giá vốn và lợi nhuận gộp \cite[slide 19]{The_Tai_Chinh}. Dùng doanh thu thuần kế toán, khác với doanh thu quy đổi của TC1.}
+\end{frame}
+
+\begin{frame}{Hai cách đánh giá khả năng sinh lời}
+\tagline{TC2-KRI04 \quad Lợi nhuận sau thuế hợp nhất \enspace (tỷ đồng)}
+\vspace{-.45em}\[
+\text{Lợi nhuận trước thuế} - \text{Chi phí thuế thu nhập doanh nghiệp}
+\]
+Trừ cả thuế hiện hành và hoãn lại. Mã 60 trên báo cáo kết quả kinh doanh hợp nhất gồm cả phần lãi thuộc cổ đông không kiểm soát \cite[slide 15]{The_Tai_Chinh}.
+\par\medskip
+\tagline{TC2-KRI03 \quad Tỷ suất sinh lợi tổng tài sản \enspace (\%)}
+\vspace{-.45em}\[
+\mathrm{ROA}=\frac{\text{Lợi nhuận sau thuế hợp nhất}}{(\text{Tổng tài sản đầu năm}+\text{Tổng tài sản cuối năm})/2}\times100\%
+\]
+Dùng lợi nhuận sau thuế làm tử số để đo mức lãi ròng trên mỗi 100 đồng tài sản bình quân \cite[slide 40]{The_Tai_Chinh}.
+\keyVH{Cần xác định dự án nào đang tích lũy tài sản và khi nào sẽ tạo doanh thu.}
+\end{frame}
+
+\section{04 \quad TC3 \quad Kiểm soát công nợ}
+\begin{frame}{Thu tiền nhanh hơn, tỷ trọng nợ vẫn tăng}
+\pairVH{Kỳ thu tiền bình quân \enspace (ngày)}
+{\barsVH{69.43}{60.90}{60\dc90}{69.43}{69\dc43}{50.96}{50\dc96}{sea}}
+{Hệ số nợ \enspace (\%)}
+{\barsVH{68.37}{58.92}{58\dc92}{60.88}{60\dc88}{68.37}{68\dc37}{rust}}
+\keyVH{Năm 2025, kỳ thu tiền rút ngắn \greenVH{18,47 ngày} trong khi hệ số nợ tăng \redVH{7,49 điểm phần trăm}. Tốc độ thu hồi phải thu khách hàng chỉ giải thích một phần nhu cầu vốn.}
+\noteVH{Nguồn \cite{csv}. Kỳ thu tiền dùng số dư bình quân trong năm. Hệ số nợ phản ánh cơ cấu nguồn vốn cuối năm.}
+\end{frame}
+
+\begin{frame}{Vì sao cần theo dõi cả phải thu và phải trả?}
+\tagline{TC3-KPI03 \quad Kỳ thu tiền bình quân \enspace (ngày)}
+\vspace{-.45em}\[
+\frac{\text{Số ngày trong năm}\times\text{Phải thu ngắn hạn bình quân của khách hàng}}{\text{Doanh thu thuần hợp nhất}}
+\]
+Lấy trung bình số dư đầu và cuối năm trước dự phòng. Dùng doanh thu thuần vì thiếu doanh thu bán chịu. Năm 2024 có 366 ngày \cite[slide 35]{The_Tai_Chinh}.
+\par\medskip
+\tagline{TC3-KRI05 \quad Hệ số nợ \enspace (\%)}
+\vspace{-.45em}\[
+\frac{\text{Tổng nợ phải trả cuối năm}}{\text{Tổng tài sản cuối năm}}\times100\%
+\]
+Tính cả các khoản không chịu lãi. Năm 2025, cứ 100 đồng tài sản thì 68,37 đồng được tài trợ bằng nợ phải trả \cite[slide 27]{The_Tai_Chinh}.
+\keyVH{Đánh giá thêm tuổi nợ khách hàng, lịch đáo hạn và cơ cấu các khoản phải trả.}
+\end{frame}

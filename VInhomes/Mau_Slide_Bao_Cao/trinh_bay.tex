@@ -1,0 +1,51 @@
+% Bố cục và đồ thị dùng chung
+\definecolor{ink}{HTML}{112D48}
+\definecolor{sea}{HTML}{00796F}
+\definecolor{rust}{HTML}{AC4323}
+\definecolor{gold}{HTML}{FAC76B}
+\definecolor{muted}{HTML}{425F73}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{structure}{fg=sea}
+\setbeamercolor{frametitle}{fg=ink,bg=white}
+\setbeamercolor{footline}{fg=muted,bg=white}
+\setbeamercolor{bibliography entry author}{fg=ink}
+\setbeamercolor{bibliography entry title}{fg=ink}
+\setbeamercolor{bibliography entry location}{fg=muted}
+\setbeamercolor{bibliography entry note}{fg=muted}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{headline}{}\pdfstringdefDisableCommands{\def\quad{ }}
+\setbeamertemplate{bibliography item}[text]
+\setbeamersize{text margin left=1cm,text margin right=1cm}
+\setbeamertemplate{frametitle}{%
+\vspace{.32cm}\par
+{\scriptsize\color{sea}\bfseries VINHOMES \quad / \quad THẺ ĐIỂM TÀI CHÍNH\hfill\insertsectionhead\par}
+\vspace{.18cm}
+{\Large\bfseries\insertframetitle\par}
+\vspace{.13cm}{\color{sea}\hrule height .65pt}\vspace{.03cm}}
+\setbeamertemplate{footline}{\hspace*{1cm}\scriptsize EM4212\quad / \quad Phân tích kinh doanh\hfill 2023--2025 \qquad \textbf{\insertframenumber}\,/\,\inserttotalframenumber\hspace*{1cm}\vspace{.22cm}}
+\newcommand{\tagline}[1]{\par{\color{sea}\bfseries #1\par}\smallskip}
+\newcommand{\noteVH}[1]{\par\smallskip{\footnotesize\color{muted}#1\par}}
+\newcommand{\keyVH}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{5pt}\colorbox{sea!8}{\parbox{\dimexpr\linewidth-10pt}{\raggedright #1}}\par\endgroup}
+\newcommand{\redVH}[1]{\textcolor{rust}{\textbf{#1}}}
+\newcommand{\greenVH}[1]{\textcolor{sea}{\textbf{#1}}}
+\newcommand{\partVH}[3]{\par\tagline{#1\quad #2}{\raggedright #3\par}\medskip}
+% Chiều cao cột tỷ lệ thuận với giá trị từng năm.
+\newcommand{\barsVH}[8]{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[muted!50] (0,0)--(6,0);
+\foreach \x/\h/\val/\yr/\clr in {1/#2/#3/2023/muted!45,3/#4/#5/2024/muted!70,5/#6/#7/2025/#8}{
+\pgfmathsetmacro{\heightVH}{2.24*\h/#1}
+\fill[\clr] (\x-.54,0) rectangle (\x+.54,\heightVH);
+\node[above,font=\small\bfseries,text=ink] at (\x,\heightVH) {\val};
+\node[below,font=\small,text=muted] at (\x,0) {\yr};}
+\end{tikzpicture}}
+\newcommand{\pairVH}[4]{%
+\begin{columns}[T,onlytextwidth]
+\begin{column}{.485\textwidth}\centering\textbf{#1}\par\medskip #2\end{column}
+\begin{column}{.485\textwidth}\centering\textbf{#3}\par\medskip #4\end{column}
+\end{columns}}
+\renewcommand{\arraystretch}{1.33}
+\newcommand{\numVH}[3]{\begin{column}{.305\textwidth}
+{\color{muted}\bfseries #1\par}\medskip{\huge\bfseries #2\par}\medskip{\raggedright #3\par}\end{column}}
+
+\newcommand{\dc}{,}

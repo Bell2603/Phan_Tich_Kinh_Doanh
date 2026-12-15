@@ -1,0 +1,32 @@
+% Biên dịch bằng latexmk -pdf mau_slide.tex
+\documentclass[10pt,aspectratio=169]{beamer}
+\input{dinh_dang}
+\input{trinh_bay}
+\title{KPI và KRI của thẻ điểm tài chính Vinhomes}
+\author{Phân tích kinh doanh EM4212}
+\date{2023--2025}
+\begin{document}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\fill[ink] (current page.south west) rectangle (current page.north east);
+\begin{scope}[shift={(current page.south west)}]
+\foreach \x/\h in {9.4/1.5,10.3/2.8,11.2/2.1,12.1/4.2,13/5.7,13.9/4.8,14.8/6.8,15.7/5.2}{
+\fill[sea!42!ink] (\x,0) rectangle ++(.75,\h);
+\foreach \y in {.3,.6,...,7}{\ifdim\y pt<\h pt \draw[ink,line width=1pt] (\x,\y)--++(.75,0);\fi}}
+\draw[gold,line width=1.4pt] (1,6.55)--(2.35,6.55);
+\end{scope}
+\end{tikzpicture}
+\color{white}
+{\bfseries PHÂN TÍCH KINH DOANH \quad / \quad EM4212}\par
+\vspace{1.35cm}
+{\fontsize{28}{32}\selectfont\bfseries KPI và KRI của\\thẻ điểm tài chính\par}
+\vspace{.45cm}
+{\LARGE\color{gold} Vinhomes \quad 2023--2025\par}
+\vspace{1.18cm}
+{\large Doanh thu \quad / \quad Sinh lời \quad / \quad Công nợ}
+\end{frame}
+\include{phan_1}
+\include{phan_2}
+\include{phan_3}
+\include{phan_4}
+\end{document}

@@ -1,0 +1,5 @@
+\beamer@sectionintoc {1}{01 \hskip 1em\relax Cách đọc thẻ điểm}{2}{0}{1}
+\beamer@sectionintoc {2}{02 \hskip 1em\relax TC1 \hskip 1em\relax Tăng trưởng doanh thu}{4}{0}{2}
+\beamer@sectionintoc {3}{03 \hskip 1em\relax TC2 \hskip 1em\relax Khả năng sinh lời}{6}{0}{3}
+\beamer@sectionintoc {4}{04 \hskip 1em\relax TC3 \hskip 1em\relax Kiểm soát công nợ}{9}{0}{4}
+\beamer@sectionintoc {5}{05 \hskip 1em\relax Tổng hợp và đề xuất}{11}{0}{5}
